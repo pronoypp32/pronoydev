@@ -22,8 +22,8 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   metadataBase: new URL('https://stdigital.com'),
   title: {
-    default: 'ST Digital - Expert SEO & Digital Marketing Services',
-    template: '%s | ST Digital'
+    default: 'Pronoy Web Mastar - Expert web development, SEO & Digital Marketing Services',
+    template: '%s | pronoy Digital'
   },
   description: 'Leading digital marketing agency in Bangladesh offering professional SEO services, social media marketing, content marketing, PPC advertising, and complete digital solutions to grow your business online.',
   keywords: [
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'ST Digital - Expert SEO & Digital Marketing Services',
+    title: 'Pronoy Web Mastar - Expert web development, SEO & Digital Marketing Services',
     description: 'Professional digital marketing and SEO services.',
   },
   robots: {

@@ -76,7 +76,7 @@ const HomePage: React.FC = () => {
     { name: 'Next.js & React', percentage: 98 },
     { name: 'WordPress Development', percentage: 92 },
     { name: 'Responsive Design', percentage: 100 },
-  ];
+   ];
 
   const advertisingSkills = [
     { name: 'Google Ads', percentage: 100 },
@@ -113,8 +113,8 @@ const HomePage: React.FC = () => {
   ];
 
   const testimonials = [
-    { name: 'John Smith', role: 'CEO, TechCorp', quote: 'Outstanding SEO results! Our organic traffic increased by 250% in just 6 months. Highly recommended!', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&auto=format&fit=crop' },
-    { name: 'Sarah Johnson', role: 'Marketing Director', quote: 'The social media campaigns delivered exceptional ROI. Our brand engagement skyrocketed!', image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&auto=format&fit=crop' },
+    { name: 'John Smith', role: 'CEO, TechCorp', quote: 'Outstanding SEO results! Our organic traffic increased by 250% in just 6 months. Highly recommended!', image: '/images/testimonial1.webp' },
+    { name: 'Sarah Johnson', role: 'Marketing Director', quote: 'The social media campaigns delivered exceptional ROI. Our brand engagement skyrocketed!', image: '/images/testimonial2.webp' },
   ];
 
   const blogPosts = [
@@ -205,7 +205,7 @@ const HomePage: React.FC = () => {
                 {/* Main Heading */}
                 <div className="space-y-2">
                   <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
-                    I am Dibyendu 
+                    I am Pronoy..
                   </h1>
                   <h2 className="text-4xl md:text-5xl lg:text-6xl font-black leading-tight">
                     <span className="inline-block min-w-[300px] md:min-w-[400px]">

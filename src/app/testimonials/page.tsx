@@ -388,7 +388,7 @@ const TestimonialsPage: React.FC = () => {
             {['all', 'fiverr', 'google', 'upwork'].map((filter) => (
               <button
                 key={filter}
-                onClick={() => setActiveFilter(filter as any)}
+                
                 className={`px-8 py-3 rounded-full font-bold uppercase tracking-wider transition-all duration-300 transform hover:scale-105 ${
                   activeFilter === filter
                     ? 'bg-gradient-to-r from-pink-500 to-red-600 text-white shadow-lg shadow-pink-500/50'
@@ -446,12 +446,7 @@ const TestimonialsPage: React.FC = () => {
                       {review.name}
                     </h3>
                     <p className="text-sm text-gray-400">{review.username}</p>
-                    {review.platform !== 'google' && (
-                      <p className="text-sm text-gray-500 flex items-center mt-1">
-                        <span className="mr-1">{(review as any).flag}</span>
-                        {(review as any).country}
-                      </p>
-                    )}
+                
                   </div>
                 </div>
 
@@ -475,13 +470,6 @@ const TestimonialsPage: React.FC = () => {
                   {review.review}
                 </p>
 
-                {/* Project Info */}
-                {review.platform !== 'google' && (
-                  <div className="space-y-2 mb-4">
-                    <p className="text-sm font-bold text-pink-500">{(review as any).project}</p>
-                    <p className="text-sm text-gray-500">Budget: {(review as any).orderValue || (review as any).budget}</p>
-                  </div>
-                )}
 
                 {/* Google Helpful */}
                 {review.platform === 'google' && (
@@ -490,7 +478,7 @@ const TestimonialsPage: React.FC = () => {
                       <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5" />
                       </svg>
-                      <span>{(review as any).helpful}</span>
+                     
                     </button>
                   </div>
                 )}
@@ -511,7 +499,7 @@ const TestimonialsPage: React.FC = () => {
         <div className="max-w-4xl mx-auto px-6 text-center">
           <span className="text-sm font-bold text-pink-500 uppercase tracking-wider">Ready to Work Together?</span>
           <h2 className="text-4xl md:text-5xl font-black text-white mt-4 mb-6">
-            Let's Create Your Success Story
+            Let&apos;s Create Your Success Story
           </h2>
           <p className="text-gray-400 text-lg mb-8 max-w-2xl mx-auto">
             Join 450+ satisfied clients who transformed their digital presence with professional web development, SEO, and marketing services

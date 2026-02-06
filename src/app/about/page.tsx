@@ -162,7 +162,7 @@ const AboutPage: React.FC = () => {
             <div className="relative order-2 lg:order-1">
               <div className="relative rounded-2xl md:rounded-3xl overflow-hidden">
                 <img
-                  src="/images/sidebar-hero.jpeg"
+                  src="/images/sidebar-hero.png"
                   alt="About Dibendu Mondal"
                   className="w-full h-auto object-cover"
                 />
@@ -180,7 +180,7 @@ const AboutPage: React.FC = () => {
               </div>
               
               <p className="text-sm md:text-base text-gray-400 leading-relaxed">
-                I&apos;m Dibendu Mondal, a full-stack web developer and digital marketing specialist with expertise in modern web technologies. My journey began over 5 years ago, and since then, I&apos;ve had the privilege of building hundreds of web applications and helping businesses grow their online presence.
+                I&apos;m Pronoy Basak, a full-stack web developer and digital marketing specialist with expertise in modern web technologies. My journey began over 5 years ago, and since then, I&apos;ve had the privilege of building hundreds of web applications and helping businesses grow their online presence.
               </p>
 
               <p className="text-sm md:text-base text-gray-400 leading-relaxed">
